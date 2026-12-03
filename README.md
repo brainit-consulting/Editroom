@@ -80,6 +80,10 @@ They need, all kept outside this repository:
 - the Sparkle signing key in the login keychain (`generate_keys --account editroom`)
 - [`create-dmg`](https://github.com/create-dmg/create-dmg) (`brew install create-dmg`) and [`gh`](https://cli.github.com)
 
+## Community projects
+
+[Editroom for Windows](https://github.com/brainit-consulting/Editroom-Windows) is an independent, community-maintained Windows 11 implementation inspired by Editroom. Please direct Windows questions, issues and pull requests to that repository.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
